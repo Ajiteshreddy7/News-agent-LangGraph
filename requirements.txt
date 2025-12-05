@@ -1,0 +1,21 @@
+# Core Dependencies
+streamlit
+python-dotenv
+
+# LangChain and AI
+langchain-core
+langchain-openai
+langgraph
+
+# Machine Learning
+scikit-learn
+numpy
+
+# API Clients
+google-search-results
+
+# PDF Generation
+reportlab
+
+# OpenAI (if not included in langchain-openai)
+openai
